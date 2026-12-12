@@ -10,7 +10,7 @@ Repository Contents
 - STAT 410 Term Project Presentation - Luke Frith.pdf: Term project presentation slides.
   
 How to Run the Code
-1. Download the repository by selecting Code → Download ZIP and extract the files.
-2. Open the R script in RStudio.
+1. Download the season-2526.csv file 
+2. Open the STAT410ProjectCode.R script in RStudio.
 3. Set the working directory to the folder containing the R script and CSV file.
 4. Run the entire R script from beginning to end.
